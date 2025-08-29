@@ -9,3 +9,5 @@
 prompt.md
 min-io/drive/*
 *.meta
+config.bat
+node_modules
